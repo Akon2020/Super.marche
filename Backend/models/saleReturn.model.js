@@ -9,8 +9,14 @@ const SaleReturn = db.define(
       primaryKey: true,
       autoIncrement: true,
     },
-    quantite: { type: DataTypes.INTEGER, allowNull: false },
-    motif: { type: DataTypes.STRING, allowNull: false },
+    quantite: {
+      type: DataTypes.INTEGER,
+      allowNull: false,
+    },
+    motif: {
+      type: DataTypes.STRING,
+      allowNull: false,
+    },
   },
   {
     tableName: "saleReturns",

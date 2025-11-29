@@ -44,7 +44,7 @@ const User = db.define(
     },
     updatedAt: {
       type: DataTypes.DATE,
-      defaultValue: DataTypes.NOW,
+      allowNull: true,
     },
     lastconnection: {
       type: DataTypes.DATE,

@@ -13,8 +13,14 @@ const StockMouvement = db.define(
       type: DataTypes.ENUM("ENTREE", "SORTIE"),
       allowNull: false,
     },
-    quantite: { type: DataTypes.INTEGER, allowNull: false },
-    motif: { type: DataTypes.STRING, allowNull: false }, // obligatoire pour sortie
+    quantite: {
+      type: DataTypes.INTEGER,
+      allowNull: false,
+    },
+    motif: {
+      type: DataTypes.STRING,
+      allowNull: false,
+    }, // obligatoire pour sortie
     fichierFacture: { type: DataTypes.STRING },
   },
   {

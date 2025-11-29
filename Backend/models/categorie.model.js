@@ -9,7 +9,19 @@ const Categorie = db.define(
       primaryKey: true,
       autoIncrement: true,
     },
-    nom: { type: DataTypes.STRING, allowNull: false, unique: true },
+    nom: {
+      type: DataTypes.STRING,
+      unique: true,
+      allowNull: false,
+    },
+    createdAt: {
+      type: DataTypes.DATE,
+      defaultValue: DataTypes.NOW,
+    },
+    updatedAt: {
+      type: DataTypes.DATE,
+      allowNull: true,
+    },
   },
   {
     tableName: "categories",

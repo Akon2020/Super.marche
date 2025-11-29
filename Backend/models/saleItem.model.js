@@ -9,12 +9,30 @@ const SaleItem = db.define(
       primaryKey: true,
       autoIncrement: true,
     },
-    quantite: { type: DataTypes.INTEGER, allowNull: false },
-    prixHT: { type: DataTypes.DECIMAL(10, 2), allowNull: false },
-    tva: { type: DataTypes.DECIMAL(5, 2), allowNull: false },
-    prixTTC: { type: DataTypes.DECIMAL(10, 2), allowNull: false },
-    reductionPourcent: { type: DataTypes.DECIMAL(5, 2), defaultValue: 0 },
-    reductionFixe: { type: DataTypes.DECIMAL(10, 2), defaultValue: 0 },
+    quantite: {
+      type: DataTypes.INTEGER,
+      allowNull: false,
+    },
+    prixHT: {
+      type: DataTypes.DECIMAL(10, 2),
+      allowNull: false,
+    },
+    tva: {
+      type: DataTypes.DECIMAL(5, 2),
+      allowNull: false,
+    },
+    prixTTC: {
+      type: DataTypes.DECIMAL(10, 2),
+      allowNull: false,
+    },
+    reductionPourcent: {
+      type: DataTypes.DECIMAL(5, 2),
+      defaultValue: 0,
+    },
+    reductionFixe: {
+      type: DataTypes.DECIMAL(10, 2),
+      defaultValue: 0,
+    },
   },
   {
     tableName: "saleItems",

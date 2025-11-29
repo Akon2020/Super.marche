@@ -9,14 +9,38 @@ const Article = db.define(
       primaryKey: true,
       autoIncrement: true,
     },
-    nom: { type: DataTypes.STRING, allowNull: false },
-    codeBarre: { type: DataTypes.STRING, unique: true },
-    prixAchat: { type: DataTypes.DECIMAL(10, 2), allowNull: false },
-    prixUnitaire: { type: DataTypes.DECIMAL(10, 2), allowNull: false }, // HT
-    tva: { type: DataTypes.DECIMAL(5, 2), defaultValue: 0 }, // % TVA
-    stockActuel: { type: DataTypes.INTEGER, defaultValue: 0 },
-    stockMinimum: { type: DataTypes.INTEGER, defaultValue: 5 },
-    image: { type: DataTypes.STRING, allowNull: true },
+    nom: {
+      type: DataTypes.STRING,
+      allowNull: false,
+    },
+    codeBarre: {
+      type: DataTypes.STRING,
+      unique: true,
+    },
+    prixAchat: {
+      type: DataTypes.DECIMAL(10, 2),
+      allowNull: false,
+    },
+    prixUnitaire: {
+      type: DataTypes.DECIMAL(10, 2),
+      allowNull: false,
+    }, // HT
+    tva: {
+      type: DataTypes.DECIMAL(5, 2),
+      defaultValue: 0,
+    }, // % TVA
+    stockActuel: {
+      type: DataTypes.INTEGER,
+      defaultValue: 0,
+    },
+    stockMinimum: {
+      type: DataTypes.INTEGER,
+      defaultValue: 5,
+    },
+    image: {
+      type: DataTypes.STRING,
+      allowNull: true,
+    },
   },
   {
     tableName: "articles",

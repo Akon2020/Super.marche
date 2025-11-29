@@ -5,7 +5,7 @@ import {
 } from "../utils/user.utils.js";
 import bcrypt from "bcryptjs";
 import jwt from "jsonwebtoken";
-import User from "../models/user.model.js";
+import { User } from "../models/index.model.js";
 import { DEFAULT_PASSWD, EMAIL, HOST_URL, JWT_SECRET } from "../config/env.js";
 import { resetPasswordEmailTemplate } from "../utils/email.template.js";
 import transporter from "../config/nodemailer.js";

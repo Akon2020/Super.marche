@@ -9,9 +9,18 @@ const CartItem = db.define(
       primaryKey: true,
       autoIncrement: true,
     },
-    quantite: { type: DataTypes.INTEGER, allowNull: false },
-    reductionPourcent: { type: DataTypes.DECIMAL(5, 2), defaultValue: 0 },
-    reductionFixe: { type: DataTypes.DECIMAL(10, 2), defaultValue: 0 },
+    quantite: {
+      type: DataTypes.INTEGER,
+      allowNull: false,
+    },
+    reductionPourcent: {
+      type: DataTypes.DECIMAL(5, 2),
+      defaultValue: 0,
+    },
+    reductionFixe: {
+      type: DataTypes.DECIMAL(10, 2),
+      defaultValue: 0,
+    },
   },
   {
     tableName: "cartItems",

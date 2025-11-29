@@ -9,7 +9,10 @@ const Fournisseur = db.define(
       primaryKey: true,
       autoIncrement: true,
     },
-    nom: { type: DataTypes.STRING, allowNull: false },
+    nom: {
+      type: DataTypes.STRING,
+      allowNull: false,
+    },
     contact: { type: DataTypes.STRING },
   },
   {
