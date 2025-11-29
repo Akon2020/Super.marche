@@ -9,11 +9,21 @@ const Fournisseur = db.define(
       primaryKey: true,
       autoIncrement: true,
     },
-    nom: {
+    nomComplet: {
       type: DataTypes.STRING,
       allowNull: false,
     },
-    contact: { type: DataTypes.STRING },
+    telephone: { type: DataTypes.JSON },
+    email: { type: DataTypes.JSON },
+    adresse: { type: DataTypes.STRING },
+    createdAt: {
+      type: DataTypes.DATE,
+      defaultValue: DataTypes.NOW,
+    },
+    updatedAt: {
+      type: DataTypes.DATE,
+      allowNull: false,
+    },
   },
   {
     tableName: "fournisseurs",
