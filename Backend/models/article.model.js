@@ -41,6 +41,14 @@ const Article = db.define(
       type: DataTypes.STRING,
       allowNull: true,
     },
+    updatedAt: {
+      type: DataTypes.DATE,
+      allowNull: true,
+    },
+    createdAt: {
+      type: DataTypes.DATE,
+      defaultValue: DataTypes.NOW,
+    },
   },
   {
     tableName: "articles",

@@ -9,6 +9,11 @@ const SaleReturn = db.define(
       primaryKey: true,
       autoIncrement: true,
     },
+    numeroFacture: {
+      type: DataTypes.INTEGER,
+      unique: true,
+      allowNull: true,
+    },
     quantite: {
       type: DataTypes.INTEGER,
       allowNull: false,

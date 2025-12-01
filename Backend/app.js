@@ -12,6 +12,7 @@ import authRouter from "./routes/auth.route.js";
 import userRouter from "./routes/user.route.js";
 import categorieRouter from "./routes/categorie.route.js";
 import fournisseurRouter from "./routes/fournisseur.route.js";
+import articleRouter from "./routes/article.route.js";
 
 const app = express();
 
@@ -45,6 +46,7 @@ app.use("/api/auth", authRouter);
 app.use("/api/users", userRouter);
 app.use("/api/categories", categorieRouter);
 app.use("/api/fournisseurs", fournisseurRouter);
+app.use("/api/articles", articleRouter);
 
 app.get("/error", errorLogs);
 app.use(errorMiddleware);

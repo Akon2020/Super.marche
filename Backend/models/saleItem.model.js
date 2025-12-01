@@ -9,6 +9,14 @@ const SaleItem = db.define(
       primaryKey: true,
       autoIncrement: true,
     },
+    idSale: {
+      type: DataTypes.INTEGER,
+      allowNull: false,
+      references: {
+        model: "sales",
+        key: "idSale",
+      },
+    },
     quantite: {
       type: DataTypes.INTEGER,
       allowNull: false,

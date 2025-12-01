@@ -23,7 +23,7 @@ export const getSingleFournisseur = async (req, res, next) => {
     res.status(500).json({ message: "Erreur serveur" });
     next(error);
   }
-};
+}; 
 
 export const getFournisseurByName = async (req, res, next) => {
   try {
