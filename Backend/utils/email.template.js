@@ -11,10 +11,10 @@ export const welcomeEmailTemplate = (nom, email, url) => {
     <p style="color: #555555">Vous pouvez contacter l'administrateur à l'adresse suivante</p>
     <a href="mailto:burningheartihs@gmail.com" style="background-color: #a42223; color: #fff; padding: 10px; border-radius: 5px; text-decoration: none">burningheartihs@gmail.com</a>
     <p style="color: #555555">A très bientôt 😇,</p>
-    <p style="color: #555555">L'équipe de <a href="${url}" style="color: #a42223; text-decoration: none">Logistra</a></p>
+    <p style="color: #555555">L'équipe de <a href="${url}" style="color: #a42223; text-decoration: none">POS</a></p>
     <hr style="border: 0; border-top: 1px solid #eeeeee; margin: 20px 0" />
     <p style="color: #999999">Ce message a été envoyé automatiquement suite à la création de votre compte. Merci de ne pas y répondre.</p>
-    <p style="color: #999999; text-align: center;">&copy; ${currentYear} Logistra – Tous droits réservés</p>
+    <p style="color: #999999; text-align: center;">&copy; ${currentYear} POS – Tous droits réservés</p>
     </div>
 </div>
 `;
@@ -26,7 +26,7 @@ export const newUserEmailTemplate = (nom, email, defaultPassword, url) => {
       <div style="text-align: center; padding-bottom: 20px;">
         <img src="https://logistra-app.vercel.app/images/logo-ucb.png" alt="Logo" style="max-width: 100%; width: auto; height: 5rem;">
       </div>
-      <h2 style="color: #333333">Bienvenue ${nom} 👋!</h2>
+      <h2 style="color: #333333">Bienvenue ${nom}</h2>
       <p style="color: #555555">Votre compte a été créé avec succès pour l'adresse email : <strong style="text-align: center">${email}</strong></p>
       <p style="color: #555555">Voici votre mot de passe par défaut pour votre première connexion :</p>
       <div style="background-color: #f2f2f2; padding: 10px; border-radius: 5px; margin: 10px 0; text-align: center;">
@@ -39,10 +39,10 @@ export const newUserEmailTemplate = (nom, email, defaultPassword, url) => {
       </p>
       <p style="color: #555555">Après votre connexion et le changement de mot de passe, vous pourrez profiter pleinement de toutes les fonctionnalités de notre système.</p>
       <p style="color: #555555">A très bientôt 😇,</p>
-      <p style="color: #555555">L'équipe de <a href="${url}" style="color: #a42223; text-decoration: none">Logistra</a></p>
+      <p style="color: #555555">L'équipe de <a href="${url}" style="color: #a42223; text-decoration: none">POS</a></p>
       <hr style="border: 0; border-top: 1px solid #eeeeee; margin: 20px 0" />
       <p style="color: #999999">Ce message a été envoyé automatiquement suite à la création de votre compte. Merci de ne pas y répondre.</p>
-      <p style="color: #999999; text-align: center;">&copy; ${currentYear} Logistra – Tous droits réservés</p>
+      <p style="color: #999999; text-align: center;">&copy; ${currentYear} POS – Tous droits réservés</p>
     </div>
   </div>`;
 };
@@ -63,7 +63,7 @@ export const resetPasswordEmailTemplate = (nom, email, url, resetToken) => {
     <p style="color: #555555">L'équipe de <a href="${url}" style="color: #a42223; text-decoration: none">BurningHear</a ></p>
     <hr style="border: 0; border-top: 1px solid #eeeeee; margin: 20px 0" />
     <p style="color: #999999">Si vous n'avez pas demandé à réinitialiser votre mot de passe, tenez nous informer <a href="mailto:akonkwaushindi@gmail.com" style="color: #a42223; text-decoration: none">en cliquant ici</a ></p>
-    <p style="color: #999999 text-align: center;">&copy; ${currentYear} Logistra – Tous droits réservés</p>
+    <p style="color: #999999 text-align: center;">&copy; ${currentYear} POS – Tous droits réservés</p>
   </div>
 </div>
 `;
@@ -118,7 +118,7 @@ export const confirmationReceptionEmailTemplate = (nom, sujet, url) => {
           </tr>
           <tr>
             <td style="color: #555555; font-size: 15px; padding-bottom: 16px;">
-              L'équipe Logistra
+              L'équipe POS
             </td>
           </tr>
   
@@ -144,7 +144,7 @@ export const confirmationReceptionEmailTemplate = (nom, sujet, url) => {
   
           <tr>
             <td align="center" style="color: #999999; font-size: 12px; padding-top: 20px;">
-              &copy; ${currentYear} Logistra – Tous droits réservés
+              &copy; ${currentYear} POS – Tous droits réservés
             </td>
           </tr>
         </table>
@@ -206,7 +206,7 @@ export const contactReplyEmailTemplate = (
           <tr>
             <td style="color: #555555; font-size: 15px; padding-bottom: 16px;">
               Cordialement,<br>
-              L'équipe Logistra
+              L'équipe POS
             </td>
           </tr>
 
@@ -232,7 +232,7 @@ export const contactReplyEmailTemplate = (
 
           <tr>
             <td align="center" style="color: #999999; font-size: 12px; padding-top: 20px;">
-              &copy; ${currentYear} Logistra – Tous droits réservés
+              &copy; ${currentYear} POS – Tous droits réservés
             </td>
           </tr>
 
@@ -289,7 +289,7 @@ export const newsletterEmailTemplate = (
           <tr>
             <td style="color: #555555; font-size: 15px; padding-bottom: 16px;">
               Cordialement,<br>
-              L'équipe Logistra
+              L'équipe POS
             </td>
           </tr>
   
@@ -375,7 +375,7 @@ export const newsletterSubscriptionConfirmationTemplate = (nom, url) => {
           </tr>
           <tr>
             <td style="color: #555555; font-size: 15px; padding-bottom: 16px;">
-              L'équipe Logistra
+              L'équipe POS
             </td>
           </tr>
 
@@ -479,7 +479,7 @@ export const eventRegistrationConfirmationTemplate = (
           </tr>
           <tr>
             <td style="color: #555555; font-size: 15px; padding-bottom: 16px;">
-              L'équipe Logistra
+              L'équipe POS
             </td>
           </tr>
 

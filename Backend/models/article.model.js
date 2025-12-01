@@ -41,6 +41,16 @@ const Article = db.define(
       type: DataTypes.STRING,
       allowNull: true,
     },
+    idCategorie: {
+      type: DataTypes.INTEGER,
+      allowNull: true,
+      references: {
+        model: "categories",
+        key: "idCategorie",
+      },
+      onUpdate: "CASCADE",
+      onDelete: "SET NULL",
+    },
     updatedAt: {
       type: DataTypes.DATE,
       allowNull: true,

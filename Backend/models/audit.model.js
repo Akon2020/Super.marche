@@ -14,6 +14,16 @@ const Audit = db.define(
       allowNull: false,
     },
     details: { type: DataTypes.TEXT },
+    idUser: {
+      type: DataTypes.INTEGER,
+      allowNull: true,
+      references: {
+        model: "users",
+        key: "idUser",
+      },
+      onUpdate: "CASCADE",
+      onDelete: "SET NULL",
+    },
   },
   {
     tableName: "auditLogs",

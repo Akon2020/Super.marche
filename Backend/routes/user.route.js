@@ -20,19 +20,19 @@ const userRouter = Router();
 userRouter.get(
   "/",
   authMiddlware,
-  authorizeRoles("admin", "manager"),
+  authorizeRoles("admin"),
   getAllUsers
 );
 userRouter.get(
   "/:id",
   authMiddlware,
-  authorizeRoles("admin", "manager"),
+  authorizeRoles("admin"),
   getSingleUser
 );
 userRouter.get(
   "/user/:email",
   authMiddlware,
-  authorizeRoles("admin", "manager"),
+  authorizeRoles("admin"),
   getUserByEmail
 );
 
