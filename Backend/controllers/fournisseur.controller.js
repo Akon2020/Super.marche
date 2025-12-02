@@ -23,7 +23,7 @@ export const getSingleFournisseur = async (req, res, next) => {
     res.status(500).json({ message: "Erreur serveur" });
     next(error);
   }
-}; 
+};
 
 export const getFournisseurByName = async (req, res, next) => {
   try {
@@ -74,7 +74,7 @@ export const createFournisseur = async (req, res, next) => {
     });
 
     return res.status(201).json({
-      message: `La catégorie ${nomComplet} a été créé avec succès`,
+      message: `Le fournisseur ${nomComplet} a été créé avec succès`,
       data: newFournisseur,
     });
   } catch (error) {

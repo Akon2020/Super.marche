@@ -14,6 +14,7 @@ import categorieRouter from "./routes/categorie.route.js";
 import fournisseurRouter from "./routes/fournisseur.route.js";
 import articleRouter from "./routes/article.route.js";
 import articleV2Router from "./routes/articleV2.route.js";
+import stockRouter from "./routes/stock.route.js";
 
 const app = express();
 
@@ -49,6 +50,7 @@ app.use("/api/categories", categorieRouter);
 app.use("/api/fournisseurs", fournisseurRouter);
 app.use("/api/articles", articleRouter);
 app.use("/api/articless", articleV2Router);
+app.use("/api/stocks", stockRouter);
 
 app.get("/error", errorLogs);
 app.use(errorMiddleware);
